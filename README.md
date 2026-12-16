@@ -1,8 +1,10 @@
 # Measuring Chinese medicine use among older adults in China
 
-## Version 1.1.0 — monitoring across multiple conditions
+## Version 1.2.0 — condition counts and paired comparisons
 
-Archived software DOI for v1.1.0 — [10.5281/zenodo.25270614](https://doi.org/10.5281/zenodo.25270614).
+This release adds within-person comparisons of treatment reports. It compares all valid answers at each interview with the same conditions answered at both interviews. It also holds the number of conditions fixed while averaging over all subsets of that size. The additional analyses examine changes in survey routing and the sensitivity of provincial resource estimates to disease history and cluster inference.
+
+The [previous release, v1.1.0](https://doi.org/10.5281/zenodo.25270614), contains the underlying workflow.
 
 The self-contained [monitoring workflow](monitoring/README.md) reconstructs condition-specific eligibility and treatment responses in four CHARLS waves. It compares measures of use, decomposes changes over time, and estimates exploratory associations with provincial resources and hospital activity. The workflow includes the full regression tables. It distributes code and public provincial inputs. All survey data and generated analysis outputs stay on the user's computer.
 
@@ -13,7 +15,7 @@ cd monitoring
 bash run.sh
 ```
 
-Read the resulting tables under `monitoring/results/monitoring/`. The earlier scripts and tables outside this directory remain available for the original capacity analysis. The two workflows have independent data directories.
+Read the base tables under `monitoring/results/monitoring/` and the additional summaries in its `comparison/` subdirectory. The earlier scripts and tables outside this directory remain available for the original capacity analysis. The two workflows have independent data directories.
 
 ## Earlier capacity study (v1.0.5)
 
