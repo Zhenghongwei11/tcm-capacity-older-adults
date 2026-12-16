@@ -2,6 +2,8 @@
 
 ## Version 1.1.0 — monitoring across multiple conditions
 
+Archived software DOI for v1.1.0 — [10.5281/zenodo.25270614](https://doi.org/10.5281/zenodo.25270614).
+
 The self-contained [monitoring workflow](monitoring/README.md) reconstructs condition-specific eligibility and treatment responses in four CHARLS waves. It compares measures of use, decomposes changes over time, and estimates exploratory associations with provincial resources and hospital activity. The workflow includes the full regression tables. It distributes code and public provincial inputs. All survey data and generated analysis outputs stay on the user's computer.
 
 Install the dependencies in `environment.yml` or follow the monitoring README. Place authorized CHARLS inputs under `monitoring/data/raw/charls/`, following the layout in that README. From the repository root, run
