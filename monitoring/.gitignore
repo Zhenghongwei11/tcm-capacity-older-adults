@@ -1,0 +1,11 @@
+data/
+plots/
+results/*
+!results/tcm/
+results/tcm/*
+!results/tcm/province_year_contextual_covariates.tsv
+!results/tcm/province_year_tcm_core_density.tsv
+!results/tcm/province_year_tcm_physician_workload.tsv
+*.dta
+*.zip
+.DS_Store

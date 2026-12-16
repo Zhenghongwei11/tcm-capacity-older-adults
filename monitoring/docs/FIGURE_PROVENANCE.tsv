@@ -1,0 +1,3 @@
+figure	script	inputs
+1	plot_monitoring.py	monitoring.tsv, decomposition.tsv
+2	plot_monitoring.py	models.tsv
