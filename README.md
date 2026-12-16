@@ -2,6 +2,8 @@
 
 ## Version 1.2.0 — condition counts and paired comparisons
 
+Archived software DOI for v1.2.0 — [10.5281/zenodo.25286107](https://doi.org/10.5281/zenodo.25286107).
+
 This release adds within-person comparisons of treatment reports. It compares all valid answers at each interview with the same conditions answered at both interviews. It also holds the number of conditions fixed while averaging over all subsets of that size. The additional analyses examine changes in survey routing and the sensitivity of provincial resource estimates to disease history and cluster inference.
 
 The [previous release, v1.1.0](https://doi.org/10.5281/zenodo.25270614), contains the underlying workflow.
