@@ -22,3 +22,18 @@ After the base models, run.sh executes scripts/tcm/compare_common_conditions.R. 
 For each person, the common set contains only conditions with valid treatment answers in both years. Treatment may change. The gap is the change in any reported use minus the change in the mean share of conditions treated. The reduction compares gaps among the same people. Inspect the subgroup with at least two common conditions because the two measures coincide when only one condition is counted. The equal-number calculation averages over all subsets of the common set’s size from each wave, allowing condition identities to differ.
 
 Paired percentile intervals use 4,999 draws of the earlier interview’s province. Restricted wild cluster tests use 9,999 draws with Webb weights. The seed is 20261216. These exploratory analyses use the same survey and do not identify causal effects. All generated outputs must remain in the authorized environment.
+
+## Editable charts in v1.3.0
+
+After running the workflow, use Python 3.9 or later with XlsxWriter 3.2.9 or later. From the monitoring directory run
+
+```bash
+python3 scripts/tcm/plot_survey_trends.py
+```
+
+The optional export reads aggregate TSV files and writes two single-sheet workbooks under `plots/monitoring/`. Cells supply the plotted points and the horizontal 95% confidence intervals.
+
+* `survey_trends.xlsx` reads `results/monitoring/monitoring.tsv`. Each wave includes its own eligible respondents.
+* `paired_gaps.xlsx` reads `results/monitoring/comparison/paired_checks.tsv`. Each group includes the same people in 2011 and 2018. The gap is the change in any use minus the change in the mean share treated, in percentage points. The reduction and its interval come directly from the paired bootstrap analysis. Columns F–H provide the distances from the estimate to each interval endpoint and the row coordinates.
+
+The two workbooks complement the existing analytical figures. This optional step leaves the statistical workflow and its input requirements unchanged.

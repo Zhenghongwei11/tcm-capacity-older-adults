@@ -1,3 +1,5 @@
 figure	script	inputs
 1	plot_monitoring.py	monitoring.tsv, decomposition.tsv
 2	plot_monitoring.py	models.tsv
+survey_trends.xlsx	plot_survey_trends.py	monitoring.tsv
+paired_gaps.xlsx	plot_survey_trends.py	comparison/paired_checks.tsv
