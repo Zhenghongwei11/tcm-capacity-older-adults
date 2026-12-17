@@ -2,6 +2,8 @@
 
 ## Version 1.3.0 — editable charts for survey trends and paired comparisons
 
+Archived software DOI for v1.3.0 — [10.5281/zenodo.25321963](https://doi.org/10.5281/zenodo.25321963).
+
 This release adds an optional Excel export for the four survey waves and the within-person comparisons. The charts read two existing aggregate tables. The analysis, cohort definitions, and statistical estimates are unchanged from v1.2.0. See the [reproduction instructions](monitoring/README.md#editable-charts-in-v130).
 
 ## Version 1.2.0 — condition counts and paired comparisons
